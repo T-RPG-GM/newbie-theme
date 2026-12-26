@@ -3,7 +3,7 @@
   "version": 1,
   "config": {
     "name": "[THEME ADDON] 뉴비 테마",
-    "version": "1.21.0",
+    "version": "1.21.1",
     "description": "마리나라 엔진 화면 전체를 파스텔 색으로 바꾸는 한국어 테마입니다. 왼쪽 세로 메뉴(휴대폰은 ☰ 메뉴)와 카드로 된 홈을 쓰고, 롤플레이 방에는 삽화를 크게 띄웁니다. 쓰기 전에 테마 라이브러리에서 기본 테마를 고르고, 이름에 [THEME ADDON]이 붙은 다른 테마는 꺼 주세요.",
     "runtime": "client",
     "enabled": false,
