@@ -6,7 +6,7 @@
 
 ## 설치
 
-[newbie-theme-1.21.5.zip](https://github.com/T-RPG-GM/newbie-theme/raw/main/newbie-theme-1.21.5.zip)을 받으세요. 압축은 풀지 않아도 됩니다.
+[newbie-theme-1.21.6.zip](https://github.com/T-RPG-GM/newbie-theme/raw/main/newbie-theme-1.21.6.zip)을 받으세요. 압축은 풀지 않아도 됩니다.
 
 마리나라는 처음에 외부 확장을 막아 둡니다. 다른 확장을 이미 쓰고 있다면 3번부터 하면 돼요.
 
